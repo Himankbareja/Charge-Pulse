@@ -1,0 +1,40 @@
+# Environment and credentials
+.env
+.env.*
+!.env.example
+.secrets/
+
+# Python environments, caches, and test output
+.venv/
+venv/
+ENV/
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+.coverage
+.coverage.*
+htmlcov/
+
+# Generated local datasets and databases
+data/*.db
+data/*.sqlite
+data/*.sqlite3
+data/*.json
+
+# Streamlit secrets
+.streamlit/secrets.toml
+
+# Build and packaging output
+build/
+dist/
+*.whl
+*.tar.gz
+
+# Local files
+.DS_Store
+*.log
+.claude/
+CLAUDE.md
