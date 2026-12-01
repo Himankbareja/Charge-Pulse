@@ -17,7 +17,7 @@ st.caption("Anomalies detected with scikit-learn, written up as stakeholder-read
 
 if not GEMINI_API_KEY:
     st.warning(
-        "No `GEMINI_API_KEY` set in `.env` — add one to generate reports "
+        "No `GEMINI_API_KEY` is configured. Add it to your environment or Streamlit secrets to generate reports "
         "(a free key is available at Google AI Studio)."
     )
 else:
@@ -32,7 +32,7 @@ else:
                         "were already saved — wait a bit (daily quotas reset every 24h) and try again."
                     )
                 else:
-                    st.error(f"Couldn't generate reports: {e}")
+                    st.error("Couldn't generate reports. Check the Gemini API key and try again.")
             else:
                 if created == 0:
                     st.info("No new anomalies found beyond what's already reported.")

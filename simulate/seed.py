@@ -20,7 +20,7 @@ def run(max_stations: int = 500, use_cache: bool = True, stations: list[dict] | 
     if stations is None:
         stations = get_stations(country_code="IN", max_results=max_stations, use_cache=use_cache)
     if not stations:
-        raise RuntimeError("No stations available — check OPENCHARGEMAP_API_KEY in .env")
+        raise RuntimeError("No stations available — check the OpenChargeMap API key and network access.")
 
     drivers = generate_drivers(NUM_DRIVERS, START_DATE, END_DATE)
 

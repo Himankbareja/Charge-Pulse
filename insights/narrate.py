@@ -24,7 +24,7 @@ for the team. No preamble, no headers, no markdown — just the paragraph."""
 
 def _client() -> genai.Client:
     if not GEMINI_API_KEY:
-        raise RuntimeError("GEMINI_API_KEY is not set — add it to your .env file.")
+        raise RuntimeError("GEMINI_API_KEY is not configured.")
     return genai.Client(api_key=GEMINI_API_KEY)
 
 
